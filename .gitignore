@@ -1,0 +1,21 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/Editor Files
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+*.swp
+*.swo
+*~
+
+# Temporary Files
+tmp_*
+temp_*
+*.tmp
+*.log
+
+# Node modules (if you add any)
+node_modules/
